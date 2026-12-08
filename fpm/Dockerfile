@@ -56,8 +56,8 @@ COPY --from=composer:2 /usr/bin/composer /usr/local/bin/
 # see https://secure.php.net/manual/en/opcache.installation.php
 COPY wordpress.ini /usr/local/etc/php/conf.d/wordpress.ini
 
-ENV WORDPRESS_VERSION 7.1.5
-ENV WORDPRESS_SHA1 f79cd80a8f8152edd88ef9be859ae765f2ec6c36
+ENV WORDPRESS_VERSION 7.2
+ENV WORDPRESS_SHA1 c637150bf7f49be7027514ba96cc3ff5389caf40
 
 RUN set -ex; \
 	curl -o wordpress.tar.gz -fSL "https://wordpress.org/wordpress-${WORDPRESS_VERSION}.tar.gz"; \
